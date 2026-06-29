@@ -1,5 +1,6 @@
 ## Hi, I'm Shahid 👋
 BSc Data Science & Business Analytics Student
+
 SG Based in Singapore
 ## 👨‍💻 About me
 I'm currently building a portfolio of projects in data science, machine learning and business analytics.
